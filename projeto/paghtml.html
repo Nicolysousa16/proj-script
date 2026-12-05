@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundo de Formatura</title>
+    <link rel="stylesheet" href="decoracao.css">
+
+</head>
+
+<body>
+
+<div class="tudo">
+
+    <aside class="menu">
+
+        <h2>Caixa de Formatura</h2>
+
+        <nav>
+            <a href="paghtml.html">Início</a>
+
+            <a href="movimentacoes.html">Movimentações</a>
+
+            <a href="estudantes.html">Estudantes</a>
+
+            <a href="historico.html">Histórico</a>
+        </nav>
+
+    </aside>
+
+
+
+    <main class="principal">
+
+        <section class="bem-vindo">
+
+            <div>
+                <h1>Bem-vindo(a) à caixa de formatura do Terceirão!</h1>
+
+                <h2>
+                    Acompanhe aqui o saldo e as movimentações da vaquinha!
+                </h2>
+            </div>
+
+        </section>
+
+
+        <section class="info">
+
+            <div class="saldo">
+                <h2>Saldo Atual</h2>
+                <h3 id="saldo-atual">R$ 0,00</h3> <!-- esse id é pra poder utilizar no js -->
+            </div>
+
+            <div class="entrada">
+                <h2>Entrada</h2>
+                <h3 id="t-entradas">R$ 0,00</h3>
+            </div>
+
+            <div class="saida">
+                <h2>Saídas</h2>
+                <h3 id="t-saidas">R$ 0,00</h3>
+            </div>
+
+        </section>
+
+        <section id="movimentacoes" class="ult-mov">
+
+            <article>
+                <h2>Últimas Movimentações</h2>
+                <div id="l-movimentacoes"></div>
+            </article>
+
+
+        </section>
+
+    </main>
+
+</div>
+<script src="dados.js"></script>
+<script src="funcionalidade.js"></script>
+</body>
+</html>
